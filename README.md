@@ -56,6 +56,16 @@ The build downloads Mole into `Vendor/` (git-ignored), copies it into the app an
 
 Releasing is one command; see [RELEASING.md](RELEASING.md).
 
+## Support
+
+Mop Up is made by [Ross Nicholson](https://rossnicholson.dev). For help, see the [support page](https://rossnicholson.dev/support) or email support@rossnicholson.dev.
+
+If Mop Up frees up space on your Mac, you can [buy me a coffee](https://buymeacoffee.com/rossnicholson) ☕
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20Ross-F6E2A4?logo=buy-me-a-coffee&labelColor=232428)](https://buymeacoffee.com/rossnicholson)
+
+---
+
 ## Licence
 
 Mop Up is free software under the [GNU General Public License v3](LICENSE), the same licence as Mole.
