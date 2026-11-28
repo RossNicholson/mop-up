@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/RossNicholson/mac-house-style",
       "state" : {
-        "revision" : "024098fea5e575615a8ba4d6ba85ea35e823509a",
-        "version" : "1.4.0"
+        "revision" : "724e79246b31d1eaa0202bf6551c7af247f47b4a",
+        "version" : "1.5.1"
       }
     }
   ],
